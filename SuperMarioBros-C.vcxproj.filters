@@ -99,5 +99,6 @@
   <ItemGroup>
     <None Include="packages.config" />
     <None Include="README.md" />
+    <None Include="smbc.conf" />
   </ItemGroup>
 </Project>
