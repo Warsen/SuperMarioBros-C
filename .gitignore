@@ -1,7 +1,6 @@
 # Project-specific files
 *.nes
 *.pal
-smbc.conf
 
 # User-specific files
 *.rsuser
